@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:1b2126,100:e5bcc3&text=Danilo%20Petraglia&fontColor=ffffff&fontSize=44&fontAlignY=36&desc=Desenvolvedor%20Full%20Stack%20%26%20de%20Jogos&descAlignY=58&descSize=18" alt="Danilo Petraglia" width="100%" />
+<img src="./banner.svg" alt="Danilo Petraglia — Desenvolvedor Full Stack e de Jogos" width="100%" />
 
 **Desenvolvedor Full Stack e de Jogos** · Osasco, SP · Inglês avançado (C1–C2)
 
@@ -55,6 +55,5 @@ Full-stack and game developer from São Paulo, Brazil, with a degree in Digital 
 
 📫 **contatodanilohp@gmail.com** · 📱 **+55 (11) 99739-6671**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:e5bcc3,100:1b2126" width="100%" alt="" />
 
 </div>
